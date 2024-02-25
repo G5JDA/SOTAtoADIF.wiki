@@ -1,3 +1,5 @@
+This page records ideas for future versions of SOTAtoADIF.
+
 - `Target >= v1.1.0`
   - `--ignore-before (-i) [date]` option.
     - Allow users to input full log csv but ignore records before specified date.
